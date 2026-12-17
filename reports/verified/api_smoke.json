@@ -1,0 +1,9 @@
+{
+  "model": "artifacts\\wdc-small-seed42\\finetuned_hard",
+  "index": "artifacts\\catalogue-index",
+  "health": "passed",
+  "identical_pair": "passed",
+  "catalogue_search": "passed",
+  "self_exclusion": "passed",
+  "invalid_input": "passed"
+}

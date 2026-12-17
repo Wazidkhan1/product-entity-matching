@@ -1,0 +1,7 @@
+{
+  "threshold": 0.41237113402061853,
+  "objective": "validation_f1",
+  "target_met": true,
+  "min_precision": null,
+  "selected_on": "validation"
+}

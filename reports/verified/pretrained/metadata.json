@@ -1,0 +1,26 @@
+{
+  "name": "pretrained",
+  "model_kind": "embedding",
+  "checkpoint": "model",
+  "max_length": 128,
+  "threads": 4,
+  "dataset_fingerprint": "b1faa4b8b717248e8073c63eb3d6a225582a0f3d402a19a3d1ab2d37dd227c19",
+  "base_model": {
+    "model": "sentence-transformers/paraphrase-MiniLM-L3-v2",
+    "resolved_revision": "4ca70771034acceecb2e72475f72050fcdde4ddc",
+    "weights_sha256": "cf1e4e2d420c664973037c3c73125d7a8fc69952495093ef8f50596f8943a433"
+  },
+  "model_sha256": "f59d73a201e0f6092d7e88ac8589f886a946725cff96d0250231d7e272e63071",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "rapidfuzz": "3.12.2",
+    "torch": "2.6.0+cpu",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.48.3",
+    "huggingface-hub": "0.28.1"
+  },
+  "timestamp_utc": "2026-12-15T12:09:16.621245+00:00"
+}

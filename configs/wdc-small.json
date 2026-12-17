@@ -1,0 +1,23 @@
+{
+  "data": "data/prepared/wdc-small",
+  "output": "artifacts/wdc-small-seed42",
+  "seed": 42,
+  "neural": true,
+  "baselines": ["fuzzy", "features", "tfidf"],
+  "model": "sentence-transformers/paraphrase-MiniLM-L3-v2",
+  "revision": "4ca70771034acceecb2e72475f72050fcdde4ddc",
+  "model_path": "artifacts/base-model",
+  "negative_modes": ["random", "hard"],
+  "negatives_per_positive": 1,
+  "epochs": 3,
+  "batch_size": 16,
+  "max_length": 128,
+  "learning_rate": 0.00002,
+  "weight_decay": 0.01,
+  "margin": 0.2,
+  "max_triplets": 1000,
+  "device": "cpu",
+  "threads": 4,
+  "min_precision": null,
+  "retrieval_evaluation": true
+}

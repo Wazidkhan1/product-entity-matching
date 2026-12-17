@@ -1,0 +1,20 @@
+{
+  "name": "fuzzy",
+  "model_kind": "fuzzy",
+  "seed": 42,
+  "dataset_fingerprint": "b1faa4b8b717248e8073c63eb3d6a225582a0f3d402a19a3d1ab2d37dd227c19",
+  "fit_seconds": 0.06249949999619275,
+  "model_sha256": "a3daca3efab7f6fd28eb43717f73f78f87981f2eed15f2cd2d281f0ddc0cd2cd",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "rapidfuzz": "3.12.2",
+    "torch": "2.6.0+cpu",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.48.3",
+    "huggingface-hub": "0.28.1"
+  },
+  "timestamp_utc": "2026-12-15T12:08:47.736343+00:00"
+}

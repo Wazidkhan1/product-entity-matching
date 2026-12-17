@@ -1,0 +1,41 @@
+{
+  "dataset_fingerprint": "b1faa4b8b717248e8073c63eb3d6a225582a0f3d402a19a3d1ab2d37dd227c19",
+  "models": {
+    "features": {
+      "predictions_checked": 4500,
+      "checkpoint_checksum_verified": true
+    },
+    "finetuned_hard": {
+      "predictions_checked": 4500,
+      "checkpoint_checksum_verified": true,
+      "changed_parameter_tensors": 53,
+      "omitted_nontrainable_legacy_buffers": [
+        "embeddings.position_ids"
+      ],
+      "triplets_checked": 1000,
+      "mean_initial_negative_similarity": 0.7877614923417569
+    },
+    "finetuned_random": {
+      "predictions_checked": 4500,
+      "checkpoint_checksum_verified": true,
+      "changed_parameter_tensors": 53,
+      "omitted_nontrainable_legacy_buffers": [
+        "embeddings.position_ids"
+      ],
+      "triplets_checked": 1000,
+      "mean_initial_negative_similarity": 0.27534664720483126
+    },
+    "fuzzy": {
+      "predictions_checked": 4500,
+      "checkpoint_checksum_verified": true
+    },
+    "pretrained": {
+      "predictions_checked": 4500,
+      "checkpoint_checksum_verified": true
+    },
+    "tfidf": {
+      "predictions_checked": 4500,
+      "checkpoint_checksum_verified": true
+    }
+  }
+}

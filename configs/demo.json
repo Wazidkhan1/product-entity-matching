@@ -1,0 +1,8 @@
+{
+  "data": "data/prepared/demo",
+  "output": "artifacts/demo",
+  "seed": 42,
+  "neural": false,
+  "baselines": ["fuzzy", "features", "tfidf"],
+  "retrieval_evaluation": true
+}

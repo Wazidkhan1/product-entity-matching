@@ -1,0 +1,75 @@
+{
+  "name": "WDC Products",
+  "synthetic": false,
+  "source": "https://webdatacommons.org/largescaleproductcorpus/wdc-products/",
+  "size": "small",
+  "corner_case_percent": 80,
+  "protocol": "official training; filtered entity-disjoint validation; official unseen test",
+  "validation_filter": {
+    "reason": "Exclude validation entities appearing in training or test",
+    "original_offers": 1000,
+    "original_pairs": 2500,
+    "overlapping_offers_removed": 500,
+    "overlapping_entities_removed": 250,
+    "unreferenced_offers_removed": 0,
+    "retained_offers": 500,
+    "retained_pairs": 897
+  },
+  "raw_archives": {
+    "80pair.zip": "b2044939cee5ea6f12148a2f3551508de3cb77660dfc91767c44daaf9d8a9c4a",
+    "val_pair.zip": "15bb323e9aff4771be1baaeb048c9b6ef7459446ccbadca61cc9cb1272cb4143"
+  },
+  "duplicate_unordered_pairs_removed": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "splits": {
+    "train": {
+      "offers": 1000,
+      "entities": 500,
+      "pairs": 2500,
+      "positives": 500,
+      "negatives": 2000,
+      "hard_negatives": 1000,
+      "missing_brand_fraction": 0.638
+    },
+    "validation": {
+      "offers": 500,
+      "entities": 250,
+      "pairs": 897,
+      "positives": 250,
+      "negatives": 647,
+      "hard_negatives": 387,
+      "missing_brand_fraction": 0.638
+    },
+    "test": {
+      "offers": 1000,
+      "entities": 500,
+      "pairs": 4500,
+      "positives": 500,
+      "negatives": 4000,
+      "hard_negatives": 3000,
+      "missing_brand_fraction": 0.673
+    }
+  },
+  "overlaps": {
+    "train/validation": {
+      "offer_ids": 0,
+      "entity_ids": 0,
+      "identical_model_inputs": 0
+    },
+    "train/test": {
+      "offer_ids": 0,
+      "entity_ids": 0,
+      "identical_model_inputs": 0
+    },
+    "validation/test": {
+      "offer_ids": 0,
+      "entity_ids": 0,
+      "identical_model_inputs": 0
+    }
+  },
+  "strict_entity_disjoint": true,
+  "dataset_fingerprint": "b1faa4b8b717248e8073c63eb3d6a225582a0f3d402a19a3d1ab2d37dd227c19"
+}
